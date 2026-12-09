@@ -7,6 +7,8 @@
 # server process.
 
 # Basic Site Settings
+url: "https://juneseogi.github.io"
+baseurl: ""
 locale                   : "en-US"
 site_theme               : "default"
 title : "Junseok Lee (이준석)"
