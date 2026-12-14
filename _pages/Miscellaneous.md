@@ -19,7 +19,7 @@ Notes and summaries of papers and textbooks studied as part of my research in th
 
 - **Local Fréchet regression with spherical predictors**  
   Im, C. J., Jeon, J. M., & Park, B. U. (2025). *Electronic Journal of Statistics*, 19(2), 5313–5367.  
-  [summary notes](/files/Local%20Fr%C3%A9chet%20regression%20with%20spherical%20predictors.pdf) · [original paper](https://doi.org/10.1214/25-EJS2462)
+  [summary notes](/files/Local%20Frechet%20regression%20with%20spherical%20predictors.pdf) · [original paper](https://doi.org/10.1214/25-EJS2462)
 
 - **Errors-in-variables regression for mixed Euclidean and non-Euclidean predictors**  
   Jeon, J. M. (2025). *Journal of Nonparametric Statistics*, 37(2), 282–318.  
