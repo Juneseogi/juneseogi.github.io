@@ -6,3 +6,4 @@ This page contains study materials for Theory of Statistics I, II (Graduate-Leve
 
 ## Lecture Notes
 - [Lecture Notes of Theory of Statistics I](https://drive.google.com/file/d/17cDpKHoz5sLIogb9JhjCDfuqZPiWYMdM/view?usp=drive_link)
+- [Lecture Notes of Theory of Statistics II](https://drive.google.com/file/d/1GICqj95gcZLOvewBH7NxljQWVMT1-4dB/view?usp=drive_link)
