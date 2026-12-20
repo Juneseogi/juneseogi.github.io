@@ -7,7 +7,7 @@ This page contains study materials for Applied Statistics (Graduate-Level Linear
 ## Lecture Notes
 - [Lecture Notes](https://drive.google.com/file/d/1t3MJT5DxxTgqjfv8vnoBZrP67RCI7qu5/view?usp=drive_link)
 
-## Qual Exam Solutions
+## Qualifying Exam Solutions
 ### 2025
 - [Summer](/files/appstat_2025_summer.pdf)
 - [Summer (Master)](/files/appstat_2025_summer_master.pdf)
