@@ -35,15 +35,3 @@ This page contains study materials for Applied Statistics (Graduate-Level Linear
 
 ### 2016
 - [Summer](/files/appstat_2016_summer.pdf)
-
-## Semester Exam Solutions
-- [Midterm](/files/appstat_2025_midterm.pdf)
-- [Final](/files/appstat_2025_final.pdf)
-
-## Assignment Solutions
-- [Assignment#1](/files/응용통계_과제1_이준석.pdf)
-- [Assignment#2](/files/응용통계_과제2_이준석.pdf)
-- [Assignment#3](/files/응용통계_과제3_이준석.pdf)
-- [Assignment#4](/files/응용통계_과제4_이준석.pdf)
-- [Assignment#5](/files/응용통계_과제5_이준석.pdf)
-- [Assignment#6](/files/응용통계_과제6_이준석.pdf)
