@@ -13,10 +13,10 @@ Hello! I'm **Junseok Lee (이준석).**
 I am a master’s student in the Department of Statistics at Seoul National University and a member of the Mathematical Data Science Lab, where I am advised by Professor Jeong Min Jeon. My research focuses on statistical methods for complex data structures, particularly non-Euclidean data and data subject to measurement error.
 My research interests include:
 
-- Non-Euclidean statistical analysis
 - Nonparametric statistical inference
+- Non-Euclidean statistical analysis
 - Measurement error
-- Psychometrics
+- Additive models
 - Applications in the social sciences
 
 I am particularly interested in developing inferential methods, including regression and density estimation, for non-Euclidean and measurement error settings, as well as exploring their applications in the social sciences.
