@@ -8,13 +8,14 @@ author_profile: true
 * Non-Euclidean statistical analysis
 * Nonparametric statistical inference
 * Measurement error
-* Psychometrics
+* Additive models
 * Applications in the social sciences
 
 ## Publications
 - **Lee, J.** and Jeon, J. M. (2026). **Fejér-Positive Sieve Likelihood for Circular Measurement Error Models without Auxiliary Data.**, *Submitted to the Electronic Journal of Statistics.*
 - **Lee, J.** and Jeon, J. M. (2026). **Deconvolution Density Estimation on Hyperspheres with Unknown Measurement Error Distributions.**, *Submitted to the Journal of the American Statistical Association.*
 - **Lee, J**., Lee, J., Ryu, S., and Jeon, J. M. (2026). **Confidence Intervals for Kernel Density and Regression Estimators on Riemannian Manifolds and Bandwidth Selection.** *Submitted to the Journal of Nonparametric Statistics.*
+- **Lee, J**., Lee, J., and Jeon, J. M. (2027). **An R Package for Additive Regression.** *In preparation.*
 
 
 ## Presentations
