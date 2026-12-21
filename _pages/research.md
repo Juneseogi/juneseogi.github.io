@@ -5,8 +5,8 @@ author_profile: true
 
 ## Research Interests
 
-* Non-Euclidean statistical analysis
 * Nonparametric statistical inference
+* Non-Euclidean statistical analysis
 * Measurement error
 * Additive models
 * Applications in the social sciences
