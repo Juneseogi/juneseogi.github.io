@@ -36,7 +36,6 @@ author_profile: true
 - Financial Mathematics
 - Probabilistic Generative Models
 - Functional Analysis
-- Differentiable Manifolds
 
 #### Undergraduate Level
 
