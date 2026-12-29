@@ -14,12 +14,9 @@ author_profile: true
 ## Publications
 - **Lee, J.** and Jeon, J. M. (2026). **Fejér-Positive Sieve Likelihood for Circular Measurement Error Models without Auxiliary Data.**, *Submitted to the Electronic Journal of Statistics.*
 - **Lee, J.** and Jeon, J. M. (2026). **Deconvolution Density Estimation on Hyperspheres with Unknown Measurement Error Distributions.**, *Submitted to the Journal of the American Statistical Association.*
-- **Lee, J.**<sup>&#42;</sup>, Ryu, S.<sup>&#42;</sup>, Lee, J.<sup>&#42;</sup>, and Jeon, J. M. (2026). **Confidence Intervals for Kernel Density and Regression Estimators on Riemannian Manifolds and Bandwidth Selection.** *Submitted to the Scandinavian Journal of Statistics.*<br>
-  <sup>&#42;</sup> These authors contributed equally to this work.
+- **Lee, J.**<sup>&#42;</sup>, Ryu, S.<sup>&#42;</sup>, Lee, J.<sup>&#42;</sup>, and Jeon, J. M. (2026). **Pointwise Confidence Intervals and Bandwidth Selection for Kernel Density and Regression Estimation on Riemannian Manifolds.** *Submitted to the Scandinavian Journal of Statistics.* [arXiv:2612.43616](https://arxiv.org/abs/2612.43616)<br>
+  <sup>&#42;</sup> These authors contributed equally and share first authorship.
 - **Lee, J**., Lee, J., and Jeon, J. M. (2027). **An R Package for Additive Regression.** *In preparation.*
-
-*: Equal contribution as co‑first authors
-
 
 ## Presentations
 
